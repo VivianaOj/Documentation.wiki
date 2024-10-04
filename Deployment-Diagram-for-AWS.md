@@ -1,4 +1,3 @@
-# **Deployment Diagram for AWS**
 
 ![image](https://github.com/user-attachments/assets/5030bffd-bd80-400f-8c8a-19b41b80f250)
 

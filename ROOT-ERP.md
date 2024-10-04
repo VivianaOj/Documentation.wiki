@@ -15,6 +15,8 @@ meredith | Martinelli| meredith@rooterp.com|
 - [User Story Map](https://rooterp.atlassian.net/projects/ROOT?selectedItem=com.atlassian.plugins.atlassian-connect-plugin:com.kretar.jira.plugin.user-story-map__easy-agile-user-story-maps-web-panel)
 - [Backlog](https://rooterp.atlassian.net/jira/software/projects/ROOT/boards/3/backlog)
 - [Architecture Backlog](https://rooterp.atlassian.net/jira/software/projects/ROOT/boards/3/backlog?epics=visible&issueParent=10102)
+
+**# Pending**
 - [Team Velocity]()
 - [User Story Prioritization]()
 - [Weekly Plan]()

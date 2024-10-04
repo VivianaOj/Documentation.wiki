@@ -20,7 +20,7 @@ meredith | Martinelli| meredith@rooterp.com|
 > ## Architecture Views 
 - [Context View](https://github.com/VivianaOj/Documentation/wiki/Context-Diagram)
 - [Functional View]
-- [Deployment View]
+- [Deployment View](https://github.com/VivianaOj/Documentation/wiki/Deployment-View)
 - [Information View]
 - [Concurrency View]
 

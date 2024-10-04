@@ -16,6 +16,14 @@ meredith | Martinelli| meredith@rooterp.com|
 - [Backlog](https://rooterp.atlassian.net/jira/software/projects/ROOT/boards/3/backlog)
 - [Architecture Backlog](https://rooterp.atlassian.net/jira/software/projects/ROOT/boards/3/backlog?epics=visible&issueParent=10102)
 
+
+> ## Architecture Views 
+- [Context View](https://github.com/VivianaOj/Documentation/wiki/Context-Diagram)
+- [Functional View]
+- [Deployment View]
+- [Information View]
+- [Concurrency View]
+
 # Pending 
 > - [Team Velocity]
 > - [User Story Prioritization]

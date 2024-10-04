@@ -17,7 +17,8 @@
 9.	Amazon Cognito: Handles user authentication, Single Sign-On, and access control.
 10.	Amazon Elastic Beanstalk: Deploys the web front-end of the ERP system.
 
-## **External System **
+## **External System**
+
 * UPS: This beckons the labyrinth of shipping services to handle logistics, intertwining the shipping requests within your ERP.
 * TaxJar: Delve deep into the crucible of tax calculations, a captivating element for transcending the complexities of sales tax.
 * CyberSource: A kaleidoscopic layer for payment processing, making sure every transaction embarks seamlessly through intricate financial tapestries.

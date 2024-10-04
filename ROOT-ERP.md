@@ -16,51 +16,51 @@ meredith | Martinelli| meredith@rooterp.com|
 - [Backlog](https://rooterp.atlassian.net/jira/software/projects/ROOT/boards/3/backlog)
 - [Architecture Backlog](https://rooterp.atlassian.net/jira/software/projects/ROOT/boards/3/backlog?epics=visible&issueParent=10102)
 
-** # Pending**
-- [Team Velocity]()
-- [User Story Prioritization]()
-- [Weekly Plan]()
+# Pending 
+> - [Team Velocity]()
+> - [User Story Prioritization]()
+> - [Weekly Plan]()
 
-## Project Scope 
+> ## Project Scope 
 
-- [Tabular WBS]()
-- [Tree WBS]()
-- [Effort Estimation]()
+> - [Tabular WBS]()
+> - [Tree WBS]()
+> - [Effort Estimation]()
 
-## Architecture 
+> ## Architecture 
 
-- [Architecture Document]()
-- [Architecture Vision]()
-- [Quality Scenarios]()
-- [Quality Scenario Prioritization]()
-- [Technical Documentation]()
+> - [Architecture Document]()
+> - [Architecture Vision]()
+> - [Quality Scenarios]()
+> - [Quality Scenario Prioritization]()
+> - [Technical Documentation]()
 
-## Architecture Views 
-- [Context View]()
-- [Functional View]()
-- [Deployment View]()
-- [Information View]()
-- [Concurrency View]()
+> ## Architecture Views 
+> - [Context View]()
+> - [Functional View]()
+> - [Deployment View]()
+> - [Information View]()
+> - [Concurrency View]()
 
-## Experiments
+> ## Experiments
 
-## UX
+> ## UX
 
-- [Documentation]()
-- [Mobile Mockups and Prototype]()
-- [Web Mockups and Prototype]()
-- [Exploratory Testing]()
-- [Mobile User Guide]()
-- [Web User Guide]()
+> - [Documentation]()
+> - [Mobile Mockups and Prototype]()
+> - [Web Mockups and Prototype]()
+> - [Exploratory Testing]()
+> - [Mobile User Guide]()
+> - [Web User Guide]()
 
-## Testing Strategy
+> ## Testing Strategy
 
-- [Testing Strategy]()
+> - [Testing Strategy]()
 
-## Work Sheet
+> ## Work Sheet
 
-- [Business Objectives]()
-- [Business and Technology Constraints]()
-- [Quality Requirements]()
-- [Technology Selection]()
-- [Architecture Backlog](https://rooterp.atlassian.net/jira/software/projects/ROOT/boards/3/backlog?epics=visible&issueParent=10102)
+> - [Business Objectives]()
+> - [Business and Technology Constraints]()
+> - [Quality Requirements]()
+> - [Technology Selection]()
+> - [Architecture Backlog](https://rooterp.atlassian.net/jira/software/projects/ROOT/boards/3/backlog?epics=visible&issueParent=10102)

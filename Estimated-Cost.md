@@ -33,3 +33,32 @@ Aptos;mso-bidi-font-family:Aptos'><span style='mso-list:Ignore'>-<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span></span><![endif]>Advanced: <b>$865.00/month</b> |<o:p></o:p></p>
 
+
+
+## Alternative Cost Estimations for Azure
+
+Component | Service | Alternative 1 (Basic) | Alternative 2 (Standard) | Alternative 3 (Advanced)
+-- | -- | -- | -- | --
+Application Gateway | Azure Application Gateway | 1 Small - $27 | 1 Medium - $55 | 2 Medium - $110
+Application Servers | Azure Virtual Machines | 2 B2s - $28 (x2) = $56 | 2 D2s_v3 - $95 (x2) = $190 | 2 D4s_v3 - $200 (x2) = $400
+Serverless Functions | Azure Functions | 1M executions - $0.20 | 5M executions - $1.00 | 10M executions - $2.00
+Database | Azure SQL Database | DTU-based S0 (Single DB) - $15 | DTU-based S1 (Single DB) - $30 | vCore-based Gen5 2 vCore (Business Critical) - $400
+NoSQL Database | Azure Cosmos DB | 400 RU/s - $23 | 1000 RU/s - $57 | 5000 RU/s - $250
+Storage | Azure Blob Storage | 50 GB - $1.15 | 100 GB - $2.30 | 500 GB - $11.50
+API Management | Azure API Management | Developer Tier - $48 | Standard Tier - $230 | Premium Tier - $2,815
+Messaging | Azure Service Bus | Basic Tier - $0.05 | Standard Tier - $10 | Premium Tier - $330
+Caching | Azure Cache for Redis | C0 - $16 | C1 - $41 | C3 - $230
+Monitoring and Logging | Azure Monitor and Log Analytics | Basic - $2 | Standard - $10 | Advanced - $20
+File Storage | Azure Files | 50 GB - $1.15 | 100 GB - $2.30 | 500 GB - $11.50
+Data Transfer | Data Transfer (Outbound) | 50 GB - $4.50 | 100 GB - $9 | 500 GB - $45
+SSL Certificate | Azure App Service Certificates | 1 Standard - $69/year (prorated monthly) | 1 Standard - $69/year (prorated monthly) | 1 Standard - $69/year (prorated monthly)
+Virtual Network Costs | VNet, NAT Gateway, VPN | 1 VNet, 1 NAT Gateway - $32 | 1 VNet, 1 NAT Gateway, VPN - $64 | 1 VNet, 2 NAT Gateways, VPN - $96
+
+
+
+<p class=MsoNormal><b><o:p>&nbsp;</o:p></b></p>
+
+<p class=MsoNormal><b>Total Estimated Cost | | $228.55/month | $664.90/month |
+$4,401.00/month |<o:p></o:p></b></p>
+
+

@@ -55,10 +55,10 @@ meredith | Martinelli| meredith@rooterp.com|
 
 > - [Testing Strategy]
 
-> ## Work Sheet
+## Work Sheet
 
-> - [Business Objectives](https://github.com/VivianaOj/Documentation/wiki/Business-Objectives)
-> - [Business and Technology Constraints](https://github.com/VivianaOj/Documentation/wiki/Business-and-Technology-Constraints)
-> - [Quality Requirements](https://github.com/VivianaOj/Documentation/wiki/Quality-Requirements)
+- [Business Objectives](https://github.com/VivianaOj/Documentation/wiki/Business-Objectives)
+- [Business and Technology Constraints](https://github.com/VivianaOj/Documentation/wiki/Business-and-Technology-Constraints)
+- [Quality Requirements](https://github.com/VivianaOj/Documentation/wiki/Quality-Requirements)
 - [Technology Selection](https://github.com/VivianaOj/Documentation/wiki/Technology-Selection) 
 - [Architecture Backlog](https://rooterp.atlassian.net/jira/software/projects/ROOT/boards/3/backlog?epics=visible&issueParent=10102)

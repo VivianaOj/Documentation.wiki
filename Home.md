@@ -1,1 +1,1 @@
-[Documentation](https://github.com/VivianaOj/Documentation/wiki/ROOT-ERP)](https://github.com/VivianaOj/Documentation/wiki/ROOT-ERP)
+[Documentation](https://github.com/VivianaOj/Documentation/wiki/ROOT-ERP)

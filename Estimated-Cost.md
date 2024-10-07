@@ -19,9 +19,9 @@ VPC and Network Costs | VPC, NAT Gateway | 1 VPC, 1 NAT Gateway - $32 | 1 VPC, 2
 
 
 <b>Total Estimated Cost</b>
-* <b> Basic: <b>51.65/month</b>
-* <b>Standard: <b>83.30/month</b>
-* <b>65.00/month</b> 
+* <b>Basic: <b>$151.65/month </b>
+* <b>Standard: <b>$383.30/month</b>
+* <b>Advanced: $865.00/month </b> 
 
 
 ## Alternative Cost Estimations for Azure

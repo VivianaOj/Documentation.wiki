@@ -45,7 +45,7 @@ Virtual Network Costs | VNet, NAT Gateway, VPN | 1 VNet, 1 NAT Gateway - $32 | 1
 
 <p class=MsoNormal><b>Total Estimated Cost | </p>
 
-* <b> 28.55/month </b>
-* <b> 64.90/month </b>
-* <b>,401.00/month</b> 
+* <b> $228.55/mon</b>
+* <b> $664.90/month  </b>
+* <b> $4,401.00/month </b> 
 

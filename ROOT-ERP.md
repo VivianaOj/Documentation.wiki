@@ -60,5 +60,5 @@ meredith | Martinelli| meredith@rooterp.com|
 > - [Business Objectives]
 > - [Business and Technology Constraints]
 > - [Quality Requirements]
-> - [Technology Selection]
-> - [Architecture Backlog](https://rooterp.atlassian.net/jira/software/projects/ROOT/boards/3/backlog?epics=visible&issueParent=10102)
+- [Technology Selection](https://github.com/VivianaOj/Documentation/wiki/Technology-Selection) 
+- [Architecture Backlog](https://rooterp.atlassian.net/jira/software/projects/ROOT/boards/3/backlog?epics=visible&issueParent=10102)

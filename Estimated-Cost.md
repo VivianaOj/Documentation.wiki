@@ -18,11 +18,11 @@ VPC and Network Costs | VPC, NAT Gateway | 1 VPC, 1 NAT Gateway - $32 | 1 VPC, 2
 
 
 
-<p class=MsoNormal><b>Total Estimated Cost</b>| 
-<b> Basic: <b>$151.65/month</b> |
-<b>Standard: <b>$383.30/month</b>
-<b>$865.00/month</b> 
-</p>
+<b>Total Estimated Cost</b>
+* <b> Basic: <b>51.65/month</b>
+* <b>Standard: <b>83.30/month</b>
+* <b>65.00/month</b> 
+
 
 ## Alternative Cost Estimations for Azure
 
@@ -43,12 +43,9 @@ Data Transfer | Data Transfer (Outbound) | 50 GB - $4.50 | 100 GB - $9 | 500 GB 
 SSL Certificate | Azure App Service Certificates | 1 Standard - $69/year (prorated monthly) | 1 Standard - $69/year (prorated monthly) | 1 Standard - $69/year (prorated monthly)
 Virtual Network Costs | VNet, NAT Gateway, VPN | 1 VNet, 1 NAT Gateway - $32 | 1 VNet, 1 NAT Gateway, VPN - $64 | 1 VNet, 2 NAT Gateways, VPN - $96
 
-
-
-<p class=MsoNormal><b><o:p>&nbsp;</o:p></b></p>
 <p class=MsoNormal><b>Total Estimated Cost | 
-<b> $228.55/month </b>
-<b> $664.90/month </b>
-<b>$4,401.00/month</b> </p>
+* <b> 28.55/month </b>
+* <b> 64.90/month </b>
+* <b>,401.00/month</b> </p>
 
 

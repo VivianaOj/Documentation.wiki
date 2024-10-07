@@ -1,30 +1,5 @@
 The Technology Selection focuses on choosing the right tools, services, and frameworks to meet the system’s functional and non-functional requirements:
 
-Layer | Component | Technology/Service | Purpose
--- | -- | -- | --
-1. Presentation Layer | Frontend Technology | React.js/Angular | Modern, interactive user interface.
-  | Hosting | Amazon S3 | High availability and scalable web hosting.
-  | CDN | Amazon CloudFront | Fast delivery of static assets, reducing latency.
-2. Application Layer | Microservices Architecture | AWS ECS / Fargate (Docker Containers) | Modular, independent ERP modules (Orders, Inventory, Invoicing, etc.).
-  | API Gateway | AWS API Gateway | Exposes RESTful APIs for frontend and external system integration.
-  | Serverless Functions | AWS Lambda | Executes short-lived tasks and external service integrations (TaxJar, UPS).
-  | Caching | Amazon ElastiCache (Redis) | Caching frequent queries and session data for improved performance.
-3. Data Layer | Relational Database | Amazon RDS (PostgreSQL/MySQL) | Transactional data storage (e.g., customers, orders, financial records).
-  | NoSQL Database | Amazon DynamoDB | Unstructured data storage (e.g., product catalogs, real-time sessions).
-  | Object Storage | Amazon S3 | Storing unstructured content (invoices, receipts, files).
-  | Backup & Replication | AWS Backup, AWS DMS | Automated backups and database replication for disaster recovery.
-4. Integration Layer | External Integrations | AWS Lambda, AWS EventBridge, AWS SQS | Event-driven architecture for external service communication (TaxJar, UPS).
-  | External Systems | API Gateway (RESTful APIs) | Secure communication with third-party services.
-5. Security Layer | Access Control | AWS IAM | Role-based access control for admins and customers.
-  | Network Security | AWS WAF, AWS Shield | Protection against common web attacks (DDoS, SQL injection).
-  | Data Encryption | AWS KMS | Data encryption at rest and in transit.
-  | Authentication & Authorization | AWS Cognito | Secure login and user management for both customers and admins.
-6. DevOps and CI/CD Layer | Continuous Integration/Delivery | AWS CodePipeline, CodeBuild, CodeDeploy | Automates build, test, and deployment processes.
-  | Monitoring & Logging | AWS CloudWatch, AWS X-Ray | Monitors application health, performance bottlenecks, and logs.
-7. Monitoring & Analytics | Monitoring | AWS CloudWatch, AWS X-Ray | Provides real-time system monitoring, tracing, and error rates.
-  | Analytics | AWS QuickSight | Business intelligence and analytics for financial/operational data.
-
-
 
 ## Alternatives
 
@@ -48,5 +23,6 @@ Payment Processing | Cybersource | Secure, scalable global payment gateway suppo
 Shipping Integration | UPS Integration | Real-time shipment tracking and logistics integration for order fulfillment. | FedEx API, Shippo
 Tax Calculation | TaxJar | Automates tax calculations and compliance across different states and regions. | Avalara, Vertex
 Email Service | Amazon SES | Scalable, cost-effective email sending for transactional emails and notifications. | SendGrid, Mailgun, Azure Communication Services
+
 
 

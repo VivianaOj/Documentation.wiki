@@ -62,3 +62,4 @@ meredith | Martinelli| meredith@rooterp.com|
 - [Quality Requirements](https://github.com/VivianaOj/Documentation/wiki/Quality-Requirements)
 - [Technology Selection](https://github.com/VivianaOj/Documentation/wiki/Technology-Selection) 
 - [Architecture Backlog](https://rooterp.atlassian.net/jira/software/projects/ROOT/boards/3/backlog?epics=visible&issueParent=10102)
+- [Component Estimation (High‐Level)](https://github.com/VivianaOj/Documentation/wiki/Component--Estimation-(High%E2%80%90Level))

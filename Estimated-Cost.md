@@ -18,22 +18,11 @@ VPC and Network Costs | VPC, NAT Gateway | 1 VPC, 1 NAT Gateway - $32 | 1 VPC, 2
 
 
 
-<p class=MsoNormal><b>Total Estimated Cost</b>| | Basic: <b>$151.65/month</b> |
-<o:p></o:p></p>
-
-<p class=MsoListParagraphCxSpFirst style='text-indent:-.25in;mso-list:l0 level1 lfo1'><![if !supportLists]><span
-style='mso-ascii-font-family:Aptos;mso-fareast-font-family:Aptos;mso-hansi-font-family:
-Aptos;mso-bidi-font-family:Aptos'><span style='mso-list:Ignore'>-<span
-style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span></span><![endif]>Standard: <b>$383.30/month</b> | <o:p></o:p></p>
-
-<p class=MsoListParagraphCxSpLast style='text-indent:-.25in;mso-list:l0 level1 lfo1'><![if !supportLists]><span
-style='mso-ascii-font-family:Aptos;mso-fareast-font-family:Aptos;mso-hansi-font-family:
-Aptos;mso-bidi-font-family:Aptos'><span style='mso-list:Ignore'>-<span
-style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span></span><![endif]>Advanced: <b>$865.00/month</b> |<o:p></o:p></p>
-
-
+<p class=MsoNormal><b>Total Estimated Cost</b>| 
+<b> Basic: <b>$151.65/month</b> |
+<b>Standard: <b>$383.30/month</b>
+<b>$865.00/month</b> 
+</p>
 
 ## Alternative Cost Estimations for Azure
 
@@ -57,8 +46,9 @@ Virtual Network Costs | VNet, NAT Gateway, VPN | 1 VNet, 1 NAT Gateway - $32 | 1
 
 
 <p class=MsoNormal><b><o:p>&nbsp;</o:p></b></p>
-
-<p class=MsoNormal><b>Total Estimated Cost | | $228.55/month | $664.90/month |
-$4,401.00/month |<o:p></o:p></b></p>
+<p class=MsoNormal><b>Total Estimated Cost | 
+<b> $228.55/month </b>
+<b> $664.90/month </b>
+<b>$4,401.00/month</b> </p>
 
 

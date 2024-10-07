@@ -15,16 +15,6 @@ meredith | Martinelli| meredith@rooterp.com|
 - [User Story Map](https://rooterp.atlassian.net/projects/ROOT?selectedItem=com.atlassian.plugins.atlassian-connect-plugin:com.kretar.jira.plugin.user-story-map__easy-agile-user-story-maps-web-panel)
 - [Backlog](https://rooterp.atlassian.net/jira/software/projects/ROOT/boards/3/backlog)
 - [Architecture Backlog](https://rooterp.atlassian.net/jira/software/projects/ROOT/boards/3/backlog?epics=visible&issueParent=10102)
-
-
-> ## Architecture Views 
-- [Context View](https://github.com/VivianaOj/Documentation/wiki/Context-Diagram)
-- [Functional View](https://github.com/VivianaOj/Documentation/wiki/Functional-View)
-- [Deployment View](https://github.com/VivianaOj/Documentation/wiki/Deployment-View)
-- [Information View](https://github.com/VivianaOj/Documentation/wiki/Information-View)
-- [Concurrency View](https://github.com/VivianaOj/Documentation/wiki/Concurrency-View)
-
-# Pending 
 > - [Team Velocity]
 > - [User Story Prioritization]
 > - [Weekly Plan]
@@ -43,12 +33,12 @@ meredith | Martinelli| meredith@rooterp.com|
 > - [Quality Scenario Prioritization]
 > - [Technical Documentation]
 
-> ## Architecture Views 
-> - [Context View]
-> - [Functional View]
-> - [Deployment View]
-> - [Information View]
-> - [Concurrency View]
+## Architecture Views 
+- [Context View](https://github.com/VivianaOj/Documentation/wiki/Context-Diagram)
+- [Functional View](https://github.com/VivianaOj/Documentation/wiki/Functional-View)
+- [Deployment View](https://github.com/VivianaOj/Documentation/wiki/Deployment-View)
+- [Information View](https://github.com/VivianaOj/Documentation/wiki/Information-View)
+- [Concurrency View](https://github.com/VivianaOj/Documentation/wiki/Concurrency-View)
 
 > ## Experiments
 

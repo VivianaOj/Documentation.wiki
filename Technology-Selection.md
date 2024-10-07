@@ -1,6 +1,5 @@
 The Technology Selection focuses on choosing the right tools, services, and frameworks to meet the system’s functional and non-functional requirements:
 
-
 Layer | Component | Technology/Service | Purpose
 -- | -- | -- | --
 1. Presentation Layer | Frontend Technology | React.js/Angular | Modern, interactive user interface.
@@ -26,6 +25,7 @@ Layer | Component | Technology/Service | Purpose
   | Analytics | AWS QuickSight | Business intelligence and analytics for financial/operational data.
 
 
+
 ## Alternatives
 
 Component | Technology/Service | Rationale | Alternative
@@ -48,4 +48,5 @@ Payment Processing | Cybersource | Secure, scalable global payment gateway suppo
 Shipping Integration | UPS Integration | Real-time shipment tracking and logistics integration for order fulfillment. | FedEx API, Shippo
 Tax Calculation | TaxJar | Automates tax calculations and compliance across different states and regions. | Avalara, Vertex
 Email Service | Amazon SES | Scalable, cost-effective email sending for transactional emails and notifications. | SendGrid, Mailgun, Azure Communication Services
+
 

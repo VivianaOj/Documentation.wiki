@@ -1,4 +1,6 @@
-# The Business Objectives are high-level goals the ERP system aims to achieve for the business. These can include:
+## The Business Objectives are high-level goals the ERP system aims to achieve for the business. 
+
+These can include:
 
 * Process Efficiency: Automating business processes such as order management, invoicing, payments, and inventory tracking to reduce manual intervention.
 * Scalability: Ensuring the system can handle increased data and users (e.g., vendors, customers) as the business grows.
